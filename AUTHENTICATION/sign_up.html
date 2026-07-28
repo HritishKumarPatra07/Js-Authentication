@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Signup</title>
+
+    <link rel="stylesheet" href="/AUTHENTICATION/CSS/sign_up.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="bg-circle circle1"></div>
+    <div class="bg-circle circle2"></div>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h1>Create Account</h1>
+
+            <p>Join us and start your journey</p>
+
+
+            <!-- Added Form ID -->
+
+            <form id="signupForm">
+
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    <input type="text" id="name" placeholder="Full Name">
+
+
+
+                </div>
+                <small id="NameError" class="error"></small>
+
+
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <input type="email" id="email" placeholder="Email Address">
+
+
+
+                </div>
+                <small id="EmailError" class="error"></small>
+
+
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input type="password" id="password" placeholder="Password">
+
+                    <i class="fa-solid fa-eye" id="togglePassword"></i>
+
+                </div>
+                <small id="PasswordError" class="error"></small>
+
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input type="password" id="confirmPassword" placeholder="Confirm Password">
+
+                    <i class="fa-solid fa-eye" id="toggleConfirmPassword"></i>
+
+                </div>
+                <small id="ConfirmPasswordError" class="error"></small>
+
+
+
+                <button type="submit" id="createAccountBtn">
+
+                    Create Account
+
+                </button>
+
+
+
+                <div class="login">
+
+                    Already have an account?
+
+                    <a href="/AUTHENTICATION/AUTHENTICATION/login.html">
+                        Login
+                    </a>
+
+                </div>
+
+
+            </form>
+
+
+        </div>
+
+    </div>
+
+
+    <script src="/AUTHENTICATION/JS/sign_up.js"></script>
+
+</body>
+
+</html>

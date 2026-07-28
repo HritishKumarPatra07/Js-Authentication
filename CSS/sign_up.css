@@ -1,0 +1,498 @@
+/* ==========================================
+            GOOGLE FONT & RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:100vh;
+
+    overflow:hidden;
+
+    background:
+    linear-gradient(135deg,#050505,#111111,#000000);
+
+}
+
+/* ==========================================
+            BACKGROUND CIRCLES
+========================================== */
+
+.bg-circle{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(90px);
+
+    z-index:-1;
+
+}
+
+.circle1{
+
+    width:320px;
+    height:320px;
+
+    top:-120px;
+    left:-120px;
+
+    background:#00bfff;
+
+    opacity:.35;
+
+}
+
+.circle2{
+
+    width:300px;
+    height:300px;
+
+    right:-120px;
+    bottom:-120px;
+
+    background:#7b2ff7;
+
+    opacity:.35;
+
+}
+
+/* ==========================================
+                CONTAINER
+========================================== */
+
+.container{
+
+    width:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+
+}
+
+/* ==========================================
+                  CARD
+========================================== */
+
+.card{
+
+    width:430px;
+
+    padding:45px 38px;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.10);
+
+    border-radius:24px;
+
+    box-shadow:
+        0 25px 45px rgba(0,0,0,.65),
+        0 0 25px rgba(0,191,255,.18);
+
+    transition:.4s ease;
+
+}
+
+.card:hover{
+
+    transform:
+        perspective(1000px)
+        rotateX(3deg)
+        rotateY(-3deg)
+        translateY(-8px);
+
+    box-shadow:
+        0 30px 60px rgba(0,0,0,.75),
+        0 0 35px rgba(0,191,255,.35);
+
+}
+
+/* ==========================================
+                TITLE
+========================================== */
+
+.card h1{
+
+    text-align:center;
+
+    color:#fff;
+
+    font-size:42px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+.card p{
+
+    text-align:center;
+
+    color:#bdbdbd;
+
+    font-size:15px;
+
+    margin-bottom:35px;
+
+}
+/* ==========================================
+                INPUT BOX
+========================================== */
+
+.input-box{
+
+    position:relative;
+
+    display:flex;
+    align-items:center;
+
+    width:100%;
+    height:60px;
+
+    background:#111;
+
+    border:2px solid #333;
+
+    border-radius:16px;
+
+    padding:0 18px;
+
+    margin-bottom:22px;
+
+    transition:.35s ease;
+
+}
+
+.input-box:hover{
+
+    border-color:#00bfff;
+
+    box-shadow:0 0 18px rgba(0,191,255,.35);
+
+}
+
+.input-box i{
+
+    color:#00bfff;
+
+    font-size:18px;
+
+    margin-right:14px;
+
+}
+
+.input-box input{
+
+    flex:1;
+
+    height:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    color:#fff;
+
+    font-size:16px;
+
+    font-weight:500;
+
+}
+
+.input-box input::placeholder{
+
+    color:#888;
+
+}
+
+/* ==========================================
+            TOGGLE PASSWORD
+========================================== */
+
+#togglePassword,
+#toggleConfirmPassword{
+
+    cursor:pointer;
+
+    margin-left:10px;
+
+    color:#00bfff;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+#togglePassword:hover,
+#toggleConfirmPassword:hover{
+
+    color:#ffffff;
+    transform:scale(1.1);
+
+}
+
+/* ==========================================
+                BUTTON
+========================================== */
+
+button{
+
+    width:100%;
+
+    height:58px;
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    border-radius:16px;
+
+    color:#fff;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    background:linear-gradient(135deg,#00bfff,#0066ff);
+
+    transition:.35s ease;
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 10px 25px rgba(0,191,255,.45);
+
+}
+
+button:active{
+
+    transform:scale(.98);
+
+}
+
+/* ==========================================
+                LOGIN LINK
+========================================== */
+
+.login{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    color:#bdbdbd;
+
+    font-size:15px;
+
+}
+
+.login a{
+
+    color:#00bfff;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.login a:hover{
+
+    color:#ffffff;
+
+}
+/* ==========================================
+            VALIDATION
+========================================== */
+
+.error{
+
+    display:block;
+
+    min-height:18px;
+
+    margin:-14px 0 15px 8px;
+
+    color:#ff4d4d;
+
+    font-size:13px;
+
+    font-weight:500;
+
+}
+
+/* Success Border */
+
+.input-box.success{
+
+    border-color:#00ff88 !important;
+
+    box-shadow:
+        0 0 15px rgba(0,255,136,.45);
+
+}
+
+/* Error Border */
+
+.input-box.error{
+
+    border-color:#ff3b3b !important;
+
+    box-shadow:
+        0 0 15px rgba(255,59,59,.45);
+
+}
+
+/* ==========================================
+            INPUT FOCUS
+========================================== */
+
+.input-box:focus-within{
+
+    border-color:#00bfff;
+
+    box-shadow:
+        0 0 20px rgba(0,191,255,.45);
+
+}
+
+/* ==========================================
+            PLACEHOLDER
+========================================== */
+
+input::placeholder{
+
+    transition:.3s;
+
+}
+
+input:focus::placeholder{
+
+    opacity:.5;
+
+}
+
+/* ==========================================
+            RESPONSIVE
+========================================== */
+
+@media(max-width:500px){
+
+    .card{
+
+        width:95%;
+
+        padding:35px 25px;
+
+    }
+
+    .card h1{
+
+        font-size:32px;
+
+    }
+
+    .card p{
+
+        font-size:14px;
+
+    }
+
+    .input-box{
+
+        height:56px;
+
+    }
+
+    button{
+
+        height:56px;
+
+        font-size:16px;
+
+    }
+
+}
+
+/* ==========================================
+            SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#00bfff;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111;
+
+}
+
+/* ==========================================
+            SMOOTH ANIMATION
+========================================== */
+
+.card{
+
+    animation:fadeIn .6s ease;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}

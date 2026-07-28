@@ -1,0 +1,320 @@
+/* =======================================================================
+   GOOGLE FONT
+======================================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #0f0f0f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+/* =======================================================================
+   BACKGROUND CIRCLES
+======================================================================= */
+
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(120px);
+    z-index: -1;
+}
+
+.circle1 {
+    width: 350px;
+    height: 350px;
+    background: rgba(0, 140, 255, 0.45);
+    top: -120px;
+    left: -120px;
+}
+
+.circle2 {
+    width: 350px;
+    height: 350px;
+    background: rgba(255, 0, 120, 0.35);
+    bottom: -120px;
+    right: -120px;
+}
+
+/* =======================================================================
+   CONTAINER
+======================================================================= */
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* =======================================================================
+   CARD
+======================================================================= */
+
+.update-card {
+    width: 430px;
+    background: rgba(25, 25, 25, 0.9);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 20px;
+    padding: 35px;
+    backdrop-filter: blur(18px);
+    box-shadow: 0 20px 45px rgba(0,0,0,.5);
+}
+
+.update-card h1 {
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.update-card p {
+    color: #bbb;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+/* ==========================
+      INPUT BOX
+========================== */
+
+.input-box{
+    position:relative;
+    display:flex;
+    align-items:center;
+
+    width:100%;
+    height:52px;
+
+    background:#1d1d1d;
+
+    border:2px solid transparent;
+    border-radius:12px;
+
+    padding:0 15px;
+
+    transition:.3s;
+
+    margin-bottom:15px;
+}
+
+.input-box:focus-within{
+    border-color:#00bfff;
+}
+
+.input-box input{
+    flex:1;
+    height:100%;
+
+    background:transparent;
+    border:none;
+    outline:none;
+
+    color:#fff;
+    font-size:15px;
+
+    padding:0 12px;
+}
+
+.input-box input::placeholder{
+    color:#888;
+}
+
+.input-box i:first-child{
+    color:#bdbdbd;
+    font-size:16px;
+}
+
+/* ==========================
+      TOGGLE ICON
+========================== */
+
+#togglePassword,
+#toggleConfirmPassword{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    width:32px;
+    height:32px;
+
+    color:#00bfff;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    flex-shrink:0;
+}
+
+#togglePassword:hover,
+#toggleConfirmPassword:hover{
+
+    color:white;
+
+}
+
+/* =======================================================================
+   ERROR
+======================================================================= */
+
+.error {
+    display: block;
+    color: #ff4d4d;
+    font-size: 12px;
+    margin: -8px 0 12px 5px;
+}
+
+/* Validation */
+
+.input-success {
+    border: 2px solid #00d26a !important;
+}
+
+.input-error {
+    border: 2px solid #ff3b3b !important;
+}
+
+/* =======================================================================
+   BUTTON GROUP
+======================================================================= */
+
+.button-group {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.button-group button {
+    flex: 1;
+    height: 50px;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+/* =======================================================================
+   UPDATE BUTTON
+======================================================================= */
+
+#UpdateBtn {
+    background: linear-gradient(135deg, #00c853, #00e676);
+    color: white;
+    box-shadow: 0 10px 20px rgba(0, 200, 83, .35);
+}
+
+#UpdateBtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(0, 200, 83, .45);
+}
+
+#UpdateBtn:active {
+    transform: scale(.97);
+}
+
+/* =======================================================================
+   CANCEL BUTTON
+======================================================================= */
+
+#CancelBtn {
+    background: linear-gradient(135deg, #ff3d3d, #ff6b6b);
+    color: white;
+    box-shadow: 0 10px 20px rgba(255, 61, 61, .35);
+}
+
+#CancelBtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(255, 61, 61, .45);
+}
+
+#CancelBtn:active {
+    transform: scale(.97);
+}
+
+/* =======================================================================
+   CARD ANIMATION
+======================================================================= */
+
+.update-card {
+    animation: fadeIn .7s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* =======================================================================
+   INPUT HOVER
+======================================================================= */
+
+.input-box input:hover {
+    border-color: rgba(255, 255, 255, .2);
+}
+
+/* =======================================================================
+   RESPONSIVE
+======================================================================= */
+
+@media (max-width: 600px) {
+
+    .update-card {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .update-card h1 {
+        font-size: 25px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .button-group button {
+        width: 100%;
+    }
+}
+
+/* =======================================================================
+   SCROLLBAR
+======================================================================= */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #444;
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #666;
+}
+
+

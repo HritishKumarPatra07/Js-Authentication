@@ -1,0 +1,866 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:#050505;
+    color:#fff;
+    overflow:hidden;
+}
+
+/* Dashboard */
+
+.dashboard{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+    padding:30px;
+
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:25px;
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.8),
+    0 0 25px rgba(0,191,255,.25);
+
+    transition:.4s;
+}
+
+.dashboard:hover{
+
+    transform:
+    perspective(1000px)
+    rotateX(2deg)
+    rotateY(-2deg);
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.8),
+    0 0 35px #00bfff;
+}
+
+/* Header */
+
+header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:35px;
+
+}
+
+header h1{
+
+    font-size:34px;
+    color:#fff;
+
+}
+
+header p{
+
+    color:#bfbfbf;
+    margin-top:6px;
+
+}
+
+/* Logout */
+
+.logout-btn{
+
+    padding:13px 28px;
+
+    border:none;
+    border-radius:12px;
+
+    cursor:pointer;
+
+    color:#fff;
+    font-size:16px;
+    font-weight:600;
+
+    background:linear-gradient(45deg,#00bfff,#005eff);
+
+    transition:.35s;
+
+}
+
+.logout-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 0 20px #00bfff;
+
+}
+
+/* Profile */
+
+.profile-card{
+
+    background:#111;
+
+    border:1px solid #333;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    margin-bottom:30px;
+
+    transition:.35s;
+
+}
+
+.profile-card:hover{
+
+    border-color:#00bfff;
+
+    box-shadow:0 0 20px rgba(0,191,255,.45);
+
+}
+
+.profile-card h2{
+
+    margin-bottom:10px;
+    color:#fff;
+
+}
+
+.profile-card p{
+
+    color:#bdbdbd;
+
+}
+
+/* Table */
+
+.table-box{
+
+    overflow-x:auto;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:#111;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+}
+
+thead{
+
+    background:linear-gradient(45deg,#00bfff,#0066ff);
+
+}
+
+thead th{
+
+    padding:18px;
+
+    color:#fff;
+
+    text-align:left;
+
+    font-size:16px;
+
+}
+
+tbody td{
+
+    padding:18px;
+
+    border-bottom:1px solid #2b2b2b;
+
+    color:#ddd;
+
+}
+
+tbody tr{
+
+    transition:.3s;
+
+}
+
+tbody tr:hover{
+
+    background:#1a1a1a;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+header{
+
+    flex-direction:column;
+    align-items:flex-start;
+    gap:20px;
+
+}
+
+.dashboard{
+
+    width:95%;
+    padding:20px;
+
+}
+
+header h1{
+
+    font-size:28px;
+
+}
+
+thead th,
+tbody td{
+
+    padding:14px;
+
+}
+
+}
+
+/* =========================
+   Floating Hearts Animation
+========================= */
+
+
+.hearts{
+
+    position:fixed;
+    width:100%;
+    height:100%;
+
+    top:0;
+    left:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:-1;
+
+}
+
+
+/* Heart Style */
+
+.hearts span{
+
+    position:absolute;
+
+    bottom:-50px;
+
+    color:#ff1744;
+
+    font-size:25px;
+
+    opacity:.7;
+
+    animation:heartMove 10s linear infinite;
+
+}
+
+
+/* Different Positions */
+
+.hearts span:nth-child(1){
+
+    left:10%;
+    animation-duration:8s;
+    font-size:20px;
+
+}
+
+
+.hearts span:nth-child(2){
+
+    left:20%;
+    animation-duration:12s;
+    font-size:35px;
+
+}
+
+
+.hearts span:nth-child(3){
+
+    left:35%;
+    animation-duration:10s;
+    font-size:25px;
+
+}
+
+
+.hearts span:nth-child(4){
+
+    left:50%;
+    animation-duration:14s;
+    font-size:30px;
+
+}
+
+
+.hearts span:nth-child(5){
+
+    left:65%;
+    animation-duration:9s;
+    font-size:22px;
+
+}
+
+
+.hearts span:nth-child(6){
+
+    left:75%;
+    animation-duration:11s;
+    font-size:38px;
+
+}
+
+
+.hearts span:nth-child(7){
+
+    left:85%;
+    animation-duration:13s;
+    font-size:28px;
+
+}
+
+
+.hearts span:nth-child(8){
+
+    left:45%;
+    animation-duration:15s;
+    font-size:18px;
+
+}
+
+
+.hearts span:nth-child(9){
+
+    left:30%;
+    animation-duration:7s;
+    font-size:32px;
+
+}
+
+
+.hearts span:nth-child(10){
+
+    left:90%;
+    animation-duration:12s;
+    font-size:24px;
+
+}
+
+
+
+/* Heart Movement */
+
+@keyframes heartMove{
+
+
+0%{
+
+    transform:
+
+    translateY(0)
+    rotate(0deg)
+    scale(1);
+
+    opacity:0;
+
+}
+
+
+20%{
+
+    opacity:.8;
+
+}
+
+
+50%{
+
+    transform:
+
+    translateY(-50vh)
+    rotate(180deg)
+    scale(1.2);
+
+}
+
+
+100%{
+
+    transform:
+
+    translateY(-120vh)
+    rotate(360deg)
+    scale(.8);
+
+    opacity:0;
+
+}
+
+
+}
+
+
+
+/* Extra Background Glow */
+
+
+.dashboard::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:250px;
+
+    height:250px;
+
+    background:#00bfff;
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    opacity:.25;
+
+    top:20%;
+
+    left:10%;
+
+    z-index:-1;
+
+}
+
+
+
+.dashboard::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:250px;
+
+    height:250px;
+
+    background:#7b00ff;
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    opacity:.25;
+
+    bottom:10%;
+
+    right:10%;
+
+    z-index:-1;
+
+}
+
+
+
+/* Smooth Page Animation */
+
+
+.dashboard{
+
+    animation:showDashboard 1s ease;
+
+}
+
+
+@keyframes showDashboard{
+
+
+from{
+
+    opacity:0;
+
+    transform:
+
+    translateY(40px)
+    scale(.95);
+
+}
+
+
+to{
+
+    opacity:1;
+
+    transform:
+
+    translateY(0)
+    scale(1);
+
+}
+
+
+}
+
+
+
+/* Table Row Animation */
+
+
+tbody tr{
+
+    animation:rowShow .6s ease forwards;
+
+}
+
+
+@keyframes rowShow{
+
+
+from{
+
+    opacity:0;
+
+    transform:translateX(-30px);
+
+}
+
+
+to{
+
+    opacity:1;
+
+    transform:translateX(0);
+
+}
+
+
+}
+ /* =========================
+   Extra 3D Effects
+========================= */
+
+
+/* Header Glow */
+
+header h1{
+
+    text-shadow:
+
+    0 0 10px rgba(0,191,255,.7),
+    0 0 25px rgba(0,191,255,.4);
+
+}
+
+
+/* Button 3D Effect */
+
+.logout-btn{
+
+    box-shadow:
+
+    0 8px 20px rgba(0,191,255,.3);
+
+}
+
+
+.logout-btn:active{
+
+    transform:
+
+    translateY(2px)
+    scale(.95);
+
+}
+
+
+
+/* Table Glass Effect */
+
+.table-box{
+
+    background:
+
+    rgba(255,255,255,.03);
+
+    padding:15px;
+
+    border-radius:20px;
+
+    box-shadow:
+
+    inset 0 0 20px rgba(255,255,255,.05);
+
+}
+
+
+
+/* Table Header Animation */
+
+thead th{
+
+    letter-spacing:1px;
+
+}
+
+
+
+/* Hover Row 3D */
+
+tbody tr:hover td{
+
+    color:white;
+
+    transform:translateX(5px);
+
+}
+
+
+
+/* Mobile Design */
+
+@media(max-width:600px){
+
+
+body{
+
+    overflow:auto;
+
+}
+
+
+.dashboard{
+
+    margin:20px auto;
+
+    width:95%;
+
+    padding:20px;
+
+    border-radius:20px;
+
+}
+
+
+
+/* Header */
+
+
+header h1{
+
+    font-size:25px;
+
+}
+
+
+header p{
+
+    font-size:14px;
+
+}
+
+
+.logout-btn{
+
+    width:100%;
+
+}
+
+
+
+/* Profile */
+
+
+.profile-card{
+
+    padding:18px;
+
+}
+
+
+.profile-card h2{
+
+    font-size:20px;
+
+}
+
+
+
+/* Table */
+
+
+.table-box{
+
+    overflow-x:auto;
+
+}
+
+
+table{
+
+    min-width:600px;
+
+}
+
+
+
+}
+
+
+
+/* Small Mobile */
+
+
+@media(max-width:400px){
+
+
+.dashboard{
+
+    padding:15px;
+
+}
+
+
+header h1{
+
+    font-size:22px;
+
+}
+
+
+.logout-btn{
+
+    padding:12px;
+
+}
+
+
+
+}
+
+
+/* Cursor Glow Effect */
+
+
+.dashboard,
+.profile-card,
+.table-box{
+
+    transform-style:preserve-3d;
+
+}
+
+
+
+/* Floating Light Effect */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    width:350px;
+
+    height:350px;
+
+    border-radius:50%;
+
+    background:#00bfff;
+
+    filter:blur(150px);
+
+    top:30%;
+
+    left:-150px;
+
+    opacity:.15;
+
+    z-index:-2;
+
+}
+
+
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    width:350px;
+
+    height:350px;
+
+    border-radius:50%;
+
+    background:#8a00ff;
+
+    filter:blur(150px);
+
+    bottom:20%;
+
+    right:-150px;
+
+    opacity:.15;
+
+    z-index:-2;
+
+}
+
+/* ===========================
+      ACTION BUTTONS
+=========================== */
+/* 🌟 UPDATED: Sized tightly to display side-by-side without overflowing */
+.edit-btn,
+.delete-btn {
+    width: 58px; 
+    height: 30px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 11px;
+    transition: .3s;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.edit-btn {
+    background: #00b894;
+    margin-right: 4px;
+}
+
+.edit-btn:hover {
+    background: #00d1a0;
+    box-shadow: 0 0 10px #00d1a0;
+}
+
+.delete-btn {
+    background: #ff3b30;
+}
+
+.delete-btn:hover {
+    background: #ff5e57;
+    box-shadow: 0 0 10px red;
+}

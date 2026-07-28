@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Profile</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/AUTHENTICATION/CSS/update.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="circle circle1"></div>
+    <div class="circle circle2"></div>
+
+    <div class="container">
+
+        <div class="update-card">
+
+            <h1>Update Profile</h1>
+            <p>Edit your account information</p>
+
+            <form id="UpdateForm">
+
+                <!-- Name -->
+                <div class="input-box">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" id="Name" placeholder="Full Name">
+                </div>
+                <small id="NameError" class="error"></small>
+
+                <!-- Email -->
+                <div class="input-box">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" id="Email" placeholder="Email Address">
+                </div>
+                <small id="EmailError" class="error"></small>
+
+                <!-- Password -->
+                <div class="input-box">
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input type="password" id="Password" placeholder="Password">
+
+                    <span id="togglePassword">
+                        <i class="fa-solid fa-eye"></i>
+                    </span>
+                </div>
+                <small id="PasswordError" class="error"></small>
+
+                <!-- Confirm Password -->
+                <div class="input-box">
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input type="password" id="ConfirmPassword" placeholder="Confirm Password">
+
+                    <span id="toggleConfirmPassword">
+                        <i class="fa-solid fa-eye"></i>
+                    </span>
+                </div>
+                <small id="ConfirmPasswordError" class="error"></small>
+
+                <!-- Buttons -->
+                <div class="button-group">
+
+                    <button type="submit" id="UpdateBtn">
+                        Update Profile
+                    </button>
+
+                    <button type="button" id="CancelBtn">
+                        Cancel
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="/AUTHENTICATION/JS/update.js"></script>
+
+</body>
+
+</html>

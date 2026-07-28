@@ -1,0 +1,532 @@
+/* ==========================================
+                RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+/* ==========================================
+                BODY
+========================================== */
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+
+    background:linear-gradient(135deg,#000,#0b0b0b,#111,#000);
+
+}
+
+/* ==========================================
+            BACKGROUND CIRCLES
+========================================== */
+
+.circle{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(90px);
+
+    z-index:-1;
+
+}
+
+.circle1{
+
+    width:320px;
+    height:320px;
+
+    top:-100px;
+    left:-100px;
+
+    background:#00bfff;
+
+    opacity:.35;
+
+}
+
+.circle2{
+
+    width:300px;
+    height:300px;
+
+    right:-100px;
+    bottom:-100px;
+
+    background:#6a00ff;
+
+    opacity:.35;
+
+}
+
+/* ==========================================
+                CONTAINER
+========================================== */
+
+.container{
+
+    width:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+
+}
+
+/* ==========================================
+                LOGIN CARD
+========================================== */
+
+.login-card{
+
+    width:430px;
+
+    padding:45px 40px;
+
+    border-radius:24px;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    box-shadow:
+        0 25px 45px rgba(0,0,0,.65),
+        0 0 25px rgba(0,191,255,.18);
+
+    transition:.4s ease;
+
+}
+
+.login-card:hover{
+
+    transform:
+        perspective(1000px)
+        rotateX(3deg)
+        rotateY(-3deg)
+        translateY(-8px);
+
+    box-shadow:
+        0 30px 60px rgba(0,0,0,.75),
+        0 0 35px rgba(0,191,255,.35);
+
+}
+
+/* ==========================================
+                HEADING
+========================================== */
+
+.login-card h1{
+
+    text-align:center;
+
+    color:#fff;
+
+    font-size:38px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+.login-card p{
+
+    text-align:center;
+
+    color:#bdbdbd;
+
+    font-size:15px;
+
+    margin-bottom:35px;
+
+}
+
+/* ==========================================
+                INPUT BOX
+========================================== */
+
+.input-box{
+
+    position:relative;
+
+    display:flex;
+    align-items:center;
+
+    width:100%;
+    height:60px;
+
+    background:#111;
+
+    border:2px solid #333;
+
+    border-radius:16px;
+
+    padding:0 18px;
+
+    margin-bottom:22px;
+
+    transition:.35s ease;
+
+}
+
+.input-box:hover{
+
+    border-color:#00bfff;
+
+    box-shadow:0 0 18px rgba(0,191,255,.35);
+
+}
+
+.input-box i{
+
+    color:#00bfff;
+
+    font-size:18px;
+
+}
+
+.input-box input{
+
+    flex:1;
+
+    margin-left:14px;
+
+    height:100%;
+
+    border:none;
+    outline:none;
+
+    background:transparent;
+
+    color:#fff;
+
+    font-size:16px;
+
+}
+
+.input-box input::placeholder{
+
+    color:#888;
+
+}
+
+/* ==========================================
+            TOGGLE PASSWORD
+========================================== */
+
+#togglePassword{
+
+    margin-left:10px;
+
+    cursor:pointer;
+
+    color:#00bfff;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+#togglePassword:hover{
+
+    color:#fff;
+
+    transform:scale(1.1);
+
+}
+
+/* ==========================================
+                OPTIONS
+========================================== */
+
+.options{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+    font-size:14px;
+
+}
+
+.options label{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:#cfcfcf;
+
+}
+
+.options input{
+
+    accent-color:#00bfff;
+
+}
+
+.options a{
+
+    color:#00bfff;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.options a:hover{
+
+    color:#fff;
+
+}
+/* ==========================================
+                LOGIN BUTTON
+========================================== */
+
+button{
+
+    width:100%;
+    height:58px;
+
+    border:none;
+    outline:none;
+
+    border-radius:16px;
+
+    background:linear-gradient(135deg,#00bfff,#0066ff);
+
+    color:#fff;
+
+    font-size:18px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s ease;
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 10px 25px rgba(0,191,255,.45);
+
+}
+
+button:active{
+
+    transform:scale(.98);
+
+}
+
+/* ==========================================
+                SIGNUP LINK
+========================================== */
+
+.signup-link{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    color:#bdbdbd;
+
+    font-size:15px;
+
+}
+
+.signup-link a{
+
+    color:#00bfff;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.signup-link a:hover{
+
+    color:#fff;
+
+    text-decoration:underline;
+
+}
+
+/* ==========================================
+                VALIDATION
+========================================== */
+
+.error{
+
+    display:block;
+
+    min-height:18px;
+
+    margin:-14px 0 15px 8px;
+
+    color:#ff4d4d;
+
+    font-size:13px;
+
+    font-weight:500;
+
+}
+
+/* Error */
+
+.input-box.error{
+
+    border:2px solid #ff3b3b !important;
+
+    box-shadow:
+        0 0 15px rgba(255,59,59,.45);
+
+}
+
+/* Success */
+
+.input-box.success{
+
+    border:2px solid #00ff88 !important;
+
+    box-shadow:
+        0 0 15px rgba(0,255,136,.45);
+
+}
+
+/* Focus */
+
+.input-box:focus-within{
+
+    border-color:#00bfff;
+
+    box-shadow:
+        0 0 20px rgba(0,191,255,.45);
+
+}
+
+/* ==========================================
+                RESPONSIVE
+========================================== */
+
+@media(max-width:500px){
+
+    .login-card{
+
+        width:100%;
+
+        padding:35px 25px;
+
+    }
+
+    .login-card h1{
+
+        font-size:30px;
+
+    }
+
+    .login-card p{
+
+        font-size:14px;
+
+    }
+
+    .input-box{
+
+        height:56px;
+
+    }
+
+    button{
+
+        height:56px;
+
+        font-size:16px;
+
+    }
+
+}
+
+/* ==========================================
+                SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#00bfff;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111;
+
+}
+
+/* ==========================================
+                ANIMATION
+========================================== */
+
+.login-card{
+
+    animation:fadeIn .6s ease;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}

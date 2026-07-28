@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+
+    <link rel="stylesheet" href="/AUTHENTICATION/CSS/user_dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Floating Hearts -->
+    <div class="hearts">
+        <span>❤</span>
+        <span>❤</span>
+        <span>❤</span>
+        <span>❤</span>
+        <span>❤</span>
+        <span>❤</span>
+        <span>❤</span>
+        <span>❤</span>
+        <span>❤</span>
+        <span>❤</span>
+    </div>
+
+    <div class="dashboard">
+
+        <!-- Header -->
+        <header>
+
+            <div>
+                <h1>User Dashboard</h1>
+                <p>Welcome Back 👋</p>
+            </div>
+
+            <button class="logout-btn" id="logout">
+                Logout
+            </button>
+
+        </header>
+
+        <!-- User Card -->
+
+        <div class="profile-card">
+
+            <h2>Logged In User</h2>
+
+            <p>
+                Your account information is shown below.
+            </p>
+
+        </div>
+
+        <!-- Table -->
+
+        <div class="table-box">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Name</th>
+
+                        <th>Email</th>
+
+                        <th>Password</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="tableBody">
+
+                    <!-- JavaScript Render -->
+
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+     <script src="/AUTHENTICATION/JS/user_dashboard.js""></script>
+</body>
+
+</html>
